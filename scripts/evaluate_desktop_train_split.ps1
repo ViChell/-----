@@ -3,7 +3,7 @@ $repoRoot = Split-Path -Parent $PSScriptRoot
 Push-Location $repoRoot
 
 try {
-    $weights = '.\runs\detect\runs\desktop_training\traffic_baseline\weights\best.pt'
+    $weights = '.\weights\desktop_yolo11s_3e.pt'
     if (-not (Test-Path -LiteralPath $weights)) {
         throw "Checkpoint not found: $weights"
     }
