@@ -24,7 +24,12 @@ def main():
     parser.add_argument("--workers", type=int, default=2)
     parser.add_argument("--device", default="cpu")
     parser.add_argument("--name", default="yolo11_vehicle_437k_1280")
+    parser.add_argument("--resume", help="Path to last.pt of an interrupted run; continues it with its saved settings")
     args = parser.parse_args()
+
+    if args.resume:
+        YOLO(args.resume).train(resume=True)
+        return
 
     model = YOLO("models/yolo11-vehicle-437k.yaml")
     model.train(

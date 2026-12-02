@@ -1,0 +1,9 @@
+frame_id,split,x_px,y_px,issue,status
+5382494_0020,train,1311,1065,"Box on a roadside billboard, not a vehicle (line 9 of the label file)","open: found after the compact model was trained, kept so the training data matches the trained weights"
+5382494_0020,train,2770,1385,"Box on an unclear object in the park (could be a cart or a bench)",open
+5382494_0020,train,2826,1410,"Box on an unclear object in the park",open
+5382494_0020,train,250,1790,"Detached semi-trailer is not labelled","no change: detached trailers are not labelled as vehicles"
+8968356_0001,val,866,331,"Unlabelled dark car on the ramp west of the motorway",open
+8968356_0001,val,856,431,"Unlabelled dark car on the ramp west of the motorway",open
+8968356_0001,val,479,585,"Unlabelled dark car on the south-west loop",open
+8968356_0001,val,448,774,"Unlabelled motorcycle on the south-west loop",open
