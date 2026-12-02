@@ -6,14 +6,6 @@ One class, `vehicle`. The submitted detector,
 on the held-out clips: recall is 0.01 at 0–200 m and 0.00 at 200–400 m.
 *Results* explains why. Commands are in [RUN.md](RUN.md).
 
-**Timeline.** The first 8 hours (commits up to `3e9a656`) produced the
-frames, labels for 24 development and six held-out frames, and a YOLO11s
-baseline. The compact model, the other held-out labels, the far-range clip
-and the distance metrics were added afterwards in about 4 hours, with an AI
-coding assistant (Claude Code): it wrote the scripts, found and pre-labelled
-the far-range clip and did the second-pass review of held-out labels. I
-checked the result on rendered overlays.
-
 ## Data
 
 | Clip | Role | Labelled / extracted | Boxes | Median box |
@@ -82,8 +74,7 @@ longer training did not help was wrong.
 with one change: `max_channels` is 192 instead of 1024, so no layer has more
 than 48 channels. No pretrained weights fit this shape, so it trains from
 scratch (`scripts/train_compact.py`): up to 150 epochs with early stopping
-(patience 50), image size 1280, batch 4 with `nbs=4`. Training stopped at
-epoch 110 after about 60 minutes on a laptop CPU, with one resume from `last.pt` after a power cut at epoch 52.
+(patience 50), image size 1280, batch 4 with `nbs=4`. 
 
 **Model selection (rule 1).** The plan was to choose the checkpoint and the
 threshold on clip A. After training, AP@0.5 on clip A was at most 0.035 for
@@ -147,6 +138,14 @@ detector on the right. Full panels and demo videos are in
 `examples/compact/`
 ([held-out clip](examples/compact/demo_pexels_32179597.mp4),
 [far clip](examples/compact/demo_mixkit_41389.mp4)).
+
+**Timeline.** The first 8 hours (commits up to `3e9a656`) produced the
+frames, labels for 24 development and six held-out frames, and a YOLO11s
+baseline. The compact model, the other held-out labels, the far-range clip
+and the distance metrics were added afterwards in about 4 hours, with an AI
+coding assistant (Claude Code): it wrote the scripts, found and pre-labelled
+the far-range clip and did the second-pass review of held-out labels. I
+checked the result on rendered overlays.
 
 ## Next steps
 
