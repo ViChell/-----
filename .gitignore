@@ -1,0 +1,21 @@
+# Local Python environment and caches
+/.venv/
+__pycache__/
+*.py[cod]
+
+# Generated dataset and local prediction runs
+/dataset_v1/
+/runs/
+/review/
+
+# Local frames and annotation workspace
+/frames/
+/manual_review/
+
+# Source videos, local model weights, and temporary working files
+/*.mp4
+/yolo11s.pt
+/3405804_0001.txt
+/labelimg-crash.log
+*.bak
+*.tmp
