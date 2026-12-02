@@ -79,6 +79,22 @@ for the rounded training-mean baseline and 3.5 for a constant-zero
 prediction. These results cover frames sampled at 0, 1, 4, 9, 21 and
 30 seconds of the held-out clip.
 
+At a confidence threshold of 0.25 and a matching IoU threshold of 0.50,
+the desktop baseline matched all 21 ground-truth boxes across the six
+reviewed frames. Of 717 predictions, 21 were true positives and 696 were
+false positives, giving 2.93% precision and 100% recall. False positives
+accounted for the entire count error of 116 vehicles per frame.
+
+![Ground truth and predictions at 0 seconds](examples/desktop_baseline/eval_0000.jpg)
+
+[Watch the six-frame comparison (MP4)](examples/desktop_baseline/reviewed_frames.mp4)
+
+The left panel shows the reviewed labels; the right panel shows YOLO11s
+predictions at confidence ≥ 0.25. At 0 seconds, the model produced
+88 boxes for 2 annotated vehicles. Across all six reviewed frames,
+it matched all 21 annotations at IoU ≥ 0.50 and produced 696 false
+positives (precision 2.93%, recall 100%).
+
 ## Desktop baseline
 |     Вибірка     | Кадри | Об’єкти | Precision | Recall | mAP@0.50 | mAP@0.50:0.95 |
 |-----------------|------:|--------:|----------:|-------:|---------:|--------------:|
