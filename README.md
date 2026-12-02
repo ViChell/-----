@@ -64,3 +64,13 @@ On three consecutive validation frames from clip A, YOLO11s predicted
 0, 1 and 1 vehicles. Manual review found 39, 35 and 41, respectively.
 The mean absolute count error was 37.7 vehicles per frame. All three
 frames show the same interchange, so this result describes one scene.
+
+## Results
+
+On three consecutive validation frames from clip A, the desktop YOLO11s baseline achieved 11.0% precision, 9.57% recall and 2.19% mAP@0.50. Visual inspection showed that many predicted boxes spanned road segments and adjacent fields, while the reference boxes marked individual vehicles. This indicates poor localization on this interchange. The three-frame sample is too small to draw conclusions about other scenes.
+
+## Desktop baseline
+|     Вибірка     | Кадри | Об’єкти | Precision | Recall | mAP@0.50 | mAP@0.50:0.95 |
+|-----------------|------:|--------:|----------:|-------:|---------:|--------------:|
+| Train — B, C, D |  21   |  663    |  17,5%    | 33,2%  |  18,2%   |    8,60%      |
+| Val — A         |   3   |  115    |  11,0%    | 9,57%  |  2,19%   |    0,502%     |
