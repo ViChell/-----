@@ -19,3 +19,10 @@ __pycache__/
 /labelimg-crash.log
 *.bak
 *.tmp
+# Large pre-labelling models (downloaded automatically by Ultralytics)
+/yolo11x.pt
+/rtdetr-x.pt
+
+# LabelImg working copies of evaluation frames and local annotation runs
+/evaluation/labels_gt/*.png
+/evaluation/annotation_runs/
