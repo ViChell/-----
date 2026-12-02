@@ -73,4 +73,16 @@ On three consecutive validation frames from clip A, the desktop YOLO11s baseline
 |     Вибірка     | Кадри | Об’єкти | Precision | Recall | mAP@0.50 | mAP@0.50:0.95 |
 |-----------------|------:|--------:|----------:|-------:|---------:|--------------:|
 | Train — B, C, D |  21   |  663    |  17,5%    | 33,2%  |  18,2%   |    8,60%      |
-| Val — A         |   3   |  115    |  11,0%    | 9,57%  |  2,19%   |    0,502%     |
+| Val — A         |   3   |  115    |  11,0%    |  9,57% |   2,19%  |    0,502%     |
+
+Extending the desktop baseline run to 20 epochs did not improve validation mAP@0.50 on clip A (2.19% for both best checkpoints), and recall dropped from 9.57% to 3.48%.
+
+## Eval setup
+
+The held-out clip is `13722965_2160_3840_30fps.mp4`. It contains
+918 frames at 30 fps, with a resolution of 2160 × 3840 and a duration
+of 30.6 seconds. Clip metadata can be reproduced with
+`scripts/inspect_eval.ps1` and is recorded in `evaluation/clip_info.json`.
+
+The source filename differs from the evaluation ID listed in the task
+(`32179597`). The reported metadata describes the local file used here.
