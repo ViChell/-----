@@ -89,11 +89,9 @@ accounted for the entire count error of 116 vehicles per frame.
 
 [Watch the six-frame comparison (MP4)](examples/desktop_baseline/reviewed_frames.mp4)
 
-The left panel shows the reviewed labels; the right panel shows YOLO11s
-predictions at confidence ≥ 0.25. At 0 seconds, the model produced
-88 boxes for 2 annotated vehicles. Across all six reviewed frames,
-it matched all 21 annotations at IoU ≥ 0.50 and produced 696 false
-positives (precision 2.93%, recall 100%).
+The left panel shows the reviewed labels in green. The right panel shows
+YOLO11s predictions in red. At 0 seconds, the model produced 88 boxes
+for 2 annotated vehicles.
 
 ## Desktop baseline
 |     Вибірка     | Кадри | Об’єкти | Precision | Recall | mAP@0.50 | mAP@0.50:0.95 |
@@ -112,3 +110,9 @@ of 30.6 seconds. Clip metadata can be reproduced with
 
 The source filename differs from the evaluation ID listed in the task
 (`32179597`). The reported metadata describes the local file used here.
+
+## What next
+
+1. **Meet the 500,000-parameter limit.** I would start from the one-class model configuration and reduce the number of channels in its convolutional layers. After each change, I would build the model and count its parameters before spending time on training. Once the count was below 500,000, I would train it on the same 21 frames, check the count again in the saved weights, and compare its validation results with the desktop baseline.
+
+2. **Measure performance by distance.** I would start with the original video and check whether the camera’s field of view is known. I would record each vehicle’s box size and the reference vehicle length used to estimate its distance. I would flag estimates close to the 200 m boundary and show how many boxes change groups when the assumptions change. To measure false alarms per minute and time to first detection, I would review a continuous segment, record when each vehicle first appears and when it is first detected, and count false alarms over the reviewed duration. The six isolated frames reviewed so far are enough for a frame-by-frame check; timing requires that additional review.
