@@ -69,6 +69,16 @@ frames show the same interchange, so this result describes one scene.
 
 On three consecutive validation frames from clip A, the desktop YOLO11s baseline achieved 11.0% precision, 9.57% recall and 2.19% mAP@0.50. Visual inspection showed that many predicted boxes spanned road segments and adjacent fields, while the reference boxes marked individual vehicles. This indicates poor localization on this interchange. The three-frame sample is too small to draw conclusions about other scenes.
 
+### Desktop baseline on the held-out clip
+
+At a confidence threshold of 0.25, the fine-tuned YOLO11s baseline
+produced 717 detections across six manually reviewed frames containing
+21 annotated vehicles in total. It overcounted on every frame. Its mean
+absolute count error was 116.0 vehicles per frame, compared with 28.5
+for the rounded training-mean baseline and 3.5 for a constant-zero
+prediction. These results cover frames sampled at 0, 1, 4, 9, 21 and
+30 seconds of the held-out clip.
+
 ## Desktop baseline
 |     Вибірка     | Кадри | Об’єкти | Precision | Recall | mAP@0.50 | mAP@0.50:0.95 |
 |-----------------|------:|--------:|----------:|-------:|---------:|--------------:|

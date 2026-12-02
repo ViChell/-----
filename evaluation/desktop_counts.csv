@@ -1,0 +1,7 @@
+frame_id,actual,constant_prediction,model_prediction,model_absolute_error
+eval_0000,2,32,88,86
+eval_0001,2,32,112,110
+eval_0004,4,32,148,144
+eval_0009,5,32,133,128
+eval_0021,3,32,110,107
+eval_0030,5,32,126,121
