@@ -1,0 +1,79 @@
+{
+  "confidence_threshold": 0.39,
+  "fov_deg": 73.7,
+  "ref_scale": 1.0,
+  "reference": {
+    "pexels_32179597": "long box side = 4.5 m",
+    "mixkit_41389": "width box side = 1.8 m"
+  },
+  "frames": 41,
+  "ignored_gt_beyond_400m": 11,
+  "ignored_fp_beyond_400m": 0,
+  "map50_both_bins": 0.0022389221086380083,
+  "bins": [
+    {
+      "bin": "0-200 m",
+      "gt": 136,
+      "tp": 1,
+      "fp": 134,
+      "fn": 135,
+      "recall": 0.007352941176470588,
+      "precision": 0.007407407407407408,
+      "fp_per_min": 196.09756097560975,
+      "ttfd_median_s": 3,
+      "ttfd_mean_s": 3.0,
+      "tracks": 19,
+      "tracks_detected": 1
+    },
+    {
+      "bin": "200-400 m",
+      "gt": 67,
+      "tp": 0,
+      "fp": 6,
+      "fn": 67,
+      "recall": 0.0,
+      "precision": 0.0,
+      "fp_per_min": 8.78048780487805,
+      "ttfd_median_s": NaN,
+      "ttfd_mean_s": NaN,
+      "tracks": 6,
+      "tracks_detected": 0
+    }
+  ],
+  "per_clip": {
+    "pexels_32179597": {
+      "frames": 31,
+      "bins": {
+        "0-200 m": {
+          "tp": 1,
+          "fp": 127,
+          "fn": 86,
+          "gt": 87
+        },
+        "200-400 m": {
+          "tp": 0,
+          "fp": 6,
+          "fn": 0,
+          "gt": 0
+        }
+      }
+    },
+    "mixkit_41389": {
+      "frames": 10,
+      "bins": {
+        "0-200 m": {
+          "tp": 0,
+          "fp": 7,
+          "fn": 49,
+          "gt": 49
+        },
+        "200-400 m": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 67,
+          "gt": 67
+        }
+      }
+    }
+  }
+}

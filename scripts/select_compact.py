@@ -11,8 +11,8 @@ weights/compact_threshold.json and the checkpoint is copied to weights/compact_y
 
 Why not clip A alone. The first version of this script used only clip A. After training,
 AP@0.5 on clip A was at most 0.035 for every checkpoint (vehicles there are 8-13 px long at
-image size 1280), while on the training frames it was 0.73-0.81. Clip A therefore cannot rank
-checkpoints, and the threshold that maximised F1 on it (0.06) gave about 117 false positives
+image size 1280), while on the training frames it was 0.73 for the checkpoint clip A ranked
+first and 0.81 for the last one. Clip A therefore cannot rank checkpoints, and the threshold that maximised F1 on it (0.06) gave about 117 false positives
 per frame on the training frames. The rule was changed before the model was run on any
 held-out frame. Scores on clip A alone are still reported. The cost: 21 of the 24 frames were
 seen in training, so the choice favours later checkpoints and the threshold is optimistic.

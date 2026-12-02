@@ -3,7 +3,7 @@
 Writes, into examples/compact/:
 - demo_<clip>.mp4: detector output on the source video (every `stride`-th frame, downscaled);
 - <frame>.jpg: side-by-side panels, ground truth (green) vs. predictions (red), for the
-  labelled 1 fps frames listed in FRAMES.
+  labelled 1 fps frames listed under "panels"; <frame>_crop.jpg is a strip of one panel.
 
 The confidence threshold comes from weights/compact_threshold.json (chosen on development frames).
 Run from anywhere: the script changes to the repository root so OpenCV gets ASCII paths.
@@ -27,6 +27,8 @@ VIDEOS = {
                      "frames": "evaluation/far_clip/frames_1fps", "gt": "evaluation/far_clip/labels_gt",
                      "panels": ["far_0000", "far_0005", "far_0009"]},
 }
+
+CROPS = {"eval_0009": (770, 1180)}  # rows of the 1600 px wide panel
 
 
 def draw(image, boxes, color, thickness):
@@ -101,6 +103,9 @@ def main():
             cv2.putText(panel, f"Ground truth: {len(gt)}", (12, 34), cv2.FONT_HERSHEY_SIMPLEX, 0.9, (0, 255, 0), 2, cv2.LINE_AA)
             cv2.putText(panel, f"Compact detector: {len(pred)}", (812, 34), cv2.FONT_HERSHEY_SIMPLEX, 0.9, (0, 0, 255), 2, cv2.LINE_AA)
             cv2.imwrite(str(OUT / f"{frame_id}.jpg"), panel, [cv2.IMWRITE_JPEG_QUALITY, 88])
+            if frame_id in CROPS:  # short strip of the panel for the README
+                top, bottom = CROPS[frame_id]
+                cv2.imwrite(str(OUT / f"{frame_id}_crop.jpg"), panel[top:bottom], [cv2.IMWRITE_JPEG_QUALITY, 88])
         print(f"{name}: wrote comparison panels")
 
 

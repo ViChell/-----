@@ -3,11 +3,11 @@
 ```
 pip install -r requirements.txt
 powershell .\scripts\prepare_dataset.ps1       # builds dataset_v1 from frames/ and manual_review/
-python scripts/train_compact.py                 # about 1 hour on a laptop CPU
-python scripts/select_compact.py                # checkpoint and threshold from clip A
+python scripts/train_compact.py                 # about 1 hour on a laptop CPU; --resume <last.pt> continues an interrupted run
+python scripts/select_compact.py                # checkpoint and threshold from the 24 development frames
 python scripts/predict_frames.py --weights weights/compact_yolo11_437k.pt --images evaluation/frames_1fps --out evaluation/predictions/compact/pexels_32179597
 python scripts/predict_frames.py --weights weights/compact_yolo11_437k.pt --images evaluation/far_clip/frames_1fps --out evaluation/predictions/compact/mixkit_41389
-python scripts/evaluate_distance.py --pred evaluation/predictions/compact
+python scripts/evaluate_distance.py --pred evaluation/predictions/compact   # writes evaluation/distance_metrics.json
 ```
 
 Other scripts:
