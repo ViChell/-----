@@ -28,7 +28,7 @@ Metrics follow the task definitions, evaluated on frames sampled at 1 frame per 
 mAP@0.5 is computed over both bins together (all-point interpolated AP, one class).
 
 The confidence threshold is read from weights/compact_threshold.json, chosen on the
-validation clip A before this script was run on the held-out clips (rule 1).
+development frames before this script was run on the held-out clips (rule 1).
 """
 import argparse
 import csv
@@ -262,7 +262,7 @@ def main():
             "tracks_detected": len(times),
         })
 
-    print(f"Confidence threshold (chosen on clip A): {conf_thr}")
+    print(f"Confidence threshold (chosen on development frames): {conf_thr}")
     print(f"Frames evaluated: {r['n_frames']} (1 fps); GT boxes beyond 400 m ignored: {r['ignored_gt']}; "
           f"FP beyond 400 m ignored: {r['ignored_fp']}")
     print(f"| Metric | {BIN_NAMES[0]} | {BIN_NAMES[1]} |")

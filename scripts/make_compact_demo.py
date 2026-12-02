@@ -5,7 +5,7 @@ Writes, into examples/compact/:
 - <frame>.jpg: side-by-side panels, ground truth (green) vs. predictions (red), for the
   labelled 1 fps frames listed in FRAMES.
 
-The confidence threshold comes from weights/compact_threshold.json (chosen on clip A).
+The confidence threshold comes from weights/compact_threshold.json (chosen on development frames).
 Run from anywhere: the script changes to the repository root so OpenCV gets ASCII paths.
 """
 import json

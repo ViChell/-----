@@ -1,0 +1,15 @@
+{
+  "checkpoint": "last.pt",
+  "dev_ap50": 0.6947801797204392,
+  "dev_f1": 0.7380281690140844,
+  "conf": 0.39,
+  "dev_precision": 0.8161993769470405,
+  "dev_recall": 0.6735218508997429,
+  "train_ap50": 0.8134940298074628,
+  "clip_a_ap50": 0.0020813686321292015,
+  "clip_a_best_f1_conf": 0.01,
+  "parameters": 437707,
+  "source_run": "runs/detect/runs/compact/yolo11_vehicle_437k_1280",
+  "imgsz": 1280,
+  "selected_on": "24 development frames: 21 training (clips B, C, D) and 3 validation (clip A); held-out clips not used"
+}

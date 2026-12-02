@@ -1,0 +1,145 @@
+[
+  {
+    "checkpoint": "best.pt",
+    "dev_ap50": 0.630438951496272,
+    "dev_f1": 0.6509225092250922,
+    "conf": 0.43,
+    "dev_precision": 0.7642980935875217,
+    "dev_recall": 0.5668380462724936,
+    "train_ap50": 0.7327935445748224,
+    "clip_a_ap50": 0.035052518571186145,
+    "clip_a_best_f1_conf": 0.06
+  },
+  {
+    "checkpoint": "epoch0.pt",
+    "dev_ap50": 3.8765391608830066e-05,
+    "dev_f1": 0.0010626992561105209,
+    "conf": 0.01,
+    "dev_precision": 0.0009057971014492754,
+    "dev_recall": 0.0012853470437017994,
+    "train_ap50": 4.9632427058469156e-05,
+    "clip_a_ap50": 0.0,
+    "clip_a_best_f1_conf": 0.25
+  },
+  {
+    "checkpoint": "epoch10.pt",
+    "dev_ap50": 2.764187190756558e-05,
+    "dev_f1": 0.0,
+    "conf": 0.25,
+    "dev_precision": 0.0,
+    "dev_recall": 0.0,
+    "train_ap50": 3.6344472914281564e-05,
+    "clip_a_ap50": 0.0,
+    "clip_a_best_f1_conf": 0.25
+  },
+  {
+    "checkpoint": "epoch100.pt",
+    "dev_ap50": 0.6869440147153737,
+    "dev_f1": 0.7089337175792507,
+    "conf": 0.5,
+    "dev_precision": 0.8065573770491803,
+    "dev_recall": 0.6323907455012854,
+    "train_ap50": 0.8067932260701995,
+    "clip_a_ap50": 0.0006020065504908684,
+    "clip_a_best_f1_conf": 0.08
+  },
+  {
+    "checkpoint": "epoch20.pt",
+    "dev_ap50": 0.09197188167847023,
+    "dev_f1": 0.1366594360086768,
+    "conf": 0.01,
+    "dev_precision": 0.4375,
+    "dev_recall": 0.08097686375321336,
+    "train_ap50": 0.11005647659513022,
+    "clip_a_ap50": 0.0,
+    "clip_a_best_f1_conf": 0.25
+  },
+  {
+    "checkpoint": "epoch30.pt",
+    "dev_ap50": 0.4647120171765393,
+    "dev_f1": 0.5252669039145907,
+    "conf": 0.11,
+    "dev_precision": 0.5885167464114832,
+    "dev_recall": 0.47429305912596403,
+    "train_ap50": 0.5468130336624639,
+    "clip_a_ap50": 0.0,
+    "clip_a_best_f1_conf": 0.25
+  },
+  {
+    "checkpoint": "epoch40.pt",
+    "dev_ap50": 0.42291064267558315,
+    "dev_f1": 0.5122655122655123,
+    "conf": 0.21,
+    "dev_precision": 0.5838815789473685,
+    "dev_recall": 0.45629820051413883,
+    "train_ap50": 0.4967553839319183,
+    "clip_a_ap50": 0.0010674590179984224,
+    "clip_a_best_f1_conf": 0.01
+  },
+  {
+    "checkpoint": "epoch50.pt",
+    "dev_ap50": 0.4614190357164764,
+    "dev_f1": 0.5242984257357974,
+    "conf": 0.21,
+    "dev_precision": 0.5607613469985359,
+    "dev_recall": 0.4922879177377892,
+    "train_ap50": 0.5428223410643682,
+    "clip_a_ap50": 0.001267206359515778,
+    "clip_a_best_f1_conf": 0.01
+  },
+  {
+    "checkpoint": "epoch60.pt",
+    "dev_ap50": 0.652300982176166,
+    "dev_f1": 0.6708333333333334,
+    "conf": 0.3,
+    "dev_precision": 0.729607250755287,
+    "dev_recall": 0.6208226221079691,
+    "train_ap50": 0.7620515880992363,
+    "clip_a_ap50": 0.011821275515458073,
+    "clip_a_best_f1_conf": 0.02
+  },
+  {
+    "checkpoint": "epoch70.pt",
+    "dev_ap50": 0.6398458907343147,
+    "dev_f1": 0.6722338204592903,
+    "conf": 0.32,
+    "dev_precision": 0.7329286798179059,
+    "dev_recall": 0.6208226221079691,
+    "train_ap50": 0.7532684457535883,
+    "clip_a_ap50": 0.002053687724401444,
+    "clip_a_best_f1_conf": 0.02
+  },
+  {
+    "checkpoint": "epoch80.pt",
+    "dev_ap50": 0.621314890613849,
+    "dev_f1": 0.6506199854121079,
+    "conf": 0.48,
+    "dev_precision": 0.7521079258010118,
+    "dev_recall": 0.5732647814910026,
+    "train_ap50": 0.7292686289086424,
+    "clip_a_ap50": 0.00644426304518792,
+    "clip_a_best_f1_conf": 0.03
+  },
+  {
+    "checkpoint": "epoch90.pt",
+    "dev_ap50": 0.6939891991953734,
+    "dev_f1": 0.7251631617113851,
+    "conf": 0.44,
+    "dev_precision": 0.831946755407654,
+    "dev_recall": 0.6426735218508998,
+    "train_ap50": 0.812172010803008,
+    "clip_a_ap50": 0.005482842461233689,
+    "clip_a_best_f1_conf": 0.01
+  },
+  {
+    "checkpoint": "last.pt",
+    "dev_ap50": 0.6947801797204392,
+    "dev_f1": 0.7380281690140844,
+    "conf": 0.39,
+    "dev_precision": 0.8161993769470405,
+    "dev_recall": 0.6735218508997429,
+    "train_ap50": 0.8134940298074628,
+    "clip_a_ap50": 0.0020813686321292015,
+    "clip_a_best_f1_conf": 0.01
+  }
+]
