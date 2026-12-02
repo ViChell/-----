@@ -13,13 +13,13 @@ try {
         'train'
         'model=yolo11s.pt'
         'data=dataset.yaml'
-        'epochs=3'
+        'epochs=20'
         'imgsz=640'
         'batch=2'
         'device=cpu'
         'workers=0'
         'project=runs/desktop_training'
-        'name=traffic_baseline'
+        'name=traffic_baseline_20e'
     )
 
     & $yolo @trainArgs
